@@ -1,9 +1,10 @@
 import os
 import shutil
 
+# Run To Create Folders If Your Using This First Time
+
 SOURCE_DIR = "Converter - Normal"
 RESULT_DIR = "Results"
-x=''
 
 os.makedirs(SOURCE_DIR, exist_ok=True)
 os.makedirs(RESULT_DIR, exist_ok=True)
@@ -58,4 +59,4 @@ for file in os.listdir(SOURCE_DIR):
                  i+=1
                  continue
 print("\n"+"="*70)
-print("Generation Ended Sucsessfully")
+print("Generation Ended Successfully")
